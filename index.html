@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Balu Govindaraj — Full-Stack Developer</title>
+<meta name="description" content="Balu Govindaraj, Full-Stack Developer building Angular/React front ends, Laravel/Node.js APIs, AI-powered chatbot platforms and multi-tenant CRM systems.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('has-js');</script>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="site-nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">BG<span class="brand-dot">.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="btn-resume" href="Balu-Govindaraj-Resume.pdf" download>Résumé</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-dot"></span>Full-Stack Developer · Chennai, India</p>
+        <h1 class="hero-title">I build the pipes between what users tap<br class="d-none d-lg-block"> and what your business actually needs.</h1>
+        <p class="hero-sub">2+ years shipping production web apps end to end — Angular and React on the front end, Laravel and Node.js underneath. Lately, most of that work has been teaching systems to route, automate, and respond intelligently: chatbot platforms, multi-tenant CRMs, workflow engines.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary">View projects</a>
+          <a href="#contact" class="btn-ghost">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero-diagram reveal" aria-hidden="true">
+        <svg viewBox="0 0 420 460" class="pipeline-svg">
+          <!-- connectors -->
+          <path class="pipe-path" d="M 210 55 L 210 120" />
+          <path class="pipe-path" d="M 210 175 L 210 240" />
+          <path class="pipe-path" d="M 210 295 L 210 360" />
+          <path class="pipe-flow" d="M 210 55 L 210 120 L 210 175 L 210 240 L 210 295 L 210 360" />
+
+          <!-- node: request -->
+          <g class="pipe-node">
+            <rect x="120" y="15" width="180" height="42" rx="8"/>
+            <text x="210" y="41" text-anchor="middle" class="node-label">User request</text>
+          </g>
+
+          <!-- node: UI -->
+          <g class="pipe-node pipe-node-accent">
+            <rect x="95" y="120" width="230" height="56" rx="8"/>
+            <text x="210" y="143" text-anchor="middle" class="node-label">Angular / React UI</text>
+            <text x="210" y="161" text-anchor="middle" class="node-sublabel">TypeScript · RxJS</text>
+          </g>
+
+          <!-- node: API -->
+          <g class="pipe-node pipe-node-accent">
+            <rect x="95" y="240" width="230" height="56" rx="8"/>
+            <text x="210" y="263" text-anchor="middle" class="node-label">Laravel / Node API</text>
+            <text x="210" y="281" text-anchor="middle" class="node-sublabel">Auth · RBAC · Webhooks</text>
+          </g>
+
+          <!-- node: DB -->
+          <g class="pipe-node">
+            <rect x="120" y="360" width="180" height="42" rx="8"/>
+            <text x="210" y="386" text-anchor="middle" class="node-label">PostgreSQL / MySQL</text>
+          </g>
+
+          <!-- side label -->
+          <text x="210" y="430" text-anchor="middle" class="node-caption">multi-tenant · role-based · always deployed</text>
+        </svg>
+      </div>
+    </div>
+    <div class="hero-fade"></div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section">
+    <div class="section-inner">
+      <p class="section-eyebrow reveal">01 — About</p>
+      <div class="about-grid">
+        <h2 class="about-lead reveal">Behind the tickets, I care about the boring parts that make software trustworthy — the permissions that hold, the deploy that doesn't wake anyone up at 2am, the log that actually tells you what happened.</h2>
+        <div class="about-body reveal">
+          <p>I'm a Full-Stack Developer at Rsoft Technologies, working across Angular, React, Laravel and Node.js. Over the last two years that's meant building a chatbot &amp; automation platform with hybrid rule-based and LLM-driven responses, and a custom CRM for lead and workflow management — plus owning the unglamorous parts: server setup, CI/CD, and live deployment on Plesk.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">2+</span>
+              <span class="stat-label">years shipping<br>production code</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">4-in-1</span>
+              <span class="stat-label">chatbot, survey, WhatsApp<br>&amp; voice platform shipped</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">multi-tenant</span>
+              <span class="stat-label">RBAC across every<br>system I've built</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience" class="section section-panel">
+    <div class="section-inner">
+      <p class="section-eyebrow reveal">02 — Experience</p>
+      <h2 class="section-title reveal">Where the work has happened</h2>
+
+      <div class="log">
+        <div class="log-entry reveal">
+          <div class="log-rail"><span class="log-dot"></span></div>
+          <div class="log-content">
+            <p class="log-date">JUL 2024 — PRESENT</p>
+            <h3 class="log-role">Senior Software Developer</h3>
+            <p class="log-company">Rsoft Technologies Pvt Ltd · Chennai</p>
+            <ul class="log-list">
+              <li>Developed and maintained robust, scalable web applications using Angular and Laravel.</li>
+              <li>Built full-stack features end to end — REST APIs, authentication, and backend data flow.</li>
+              <li>Maintained server environments, domain setups, and live deployment configurations.</li>
+              <li>Owned deployments with Git and CI/CD pipelines, shipping live to Plesk-managed servers.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section">
+    <div class="section-inner">
+      <p class="section-eyebrow reveal">03 — Projects</p>
+      <h2 class="section-title reveal">Two systems I've built end to end</h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card reveal">
+          <div class="project-head">
+            <h3>Chatbot &amp; Survey Automation Platform</h3>
+            <p class="project-tagline">Rule-based logic and LLM responses, working the same shift.</p>
+          </div>
+          <div class="stack-row">
+            <span class="stack-eyebrow">STACK</span>
+            <span class="pill">Angular</span><span class="pill">Node.js</span><span class="pill">Laravel</span><span class="pill">MySQL</span>
+          </div>
+          <ul class="project-list">
+            <li>Four products in one platform — Chatbot, Survey Forms, WhatsApp Bot, and an AI Voice Agent.</li>
+            <li>Hybrid architecture: a FAQ module for instant answers, handing off to an LLM for anything more complex.</li>
+            <li>Drag-and-drop builder for surveys and chat flows, with conditional and skip logic.</li>
+            <li>Multi-tenant from the ground up — Super Admin / Admin / User roles, data masking, subscription limits.</li>
+            <li>WhatsApp API, email notifications, and webhooks wired in for real-time CRM sync.</li>
+          </ul>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-head">
+            <h3>CRM System</h3>
+            <p class="project-tagline">Leads, workflows, and follow-ups — without the spreadsheet.</p>
+          </div>
+          <div class="stack-row">
+            <span class="stack-eyebrow">STACK</span>
+            <span class="pill">React</span><span class="pill">Laravel</span><span class="pill">PostgreSQL</span>
+          </div>
+          <ul class="project-list">
+            <li>Custom CRM to capture, track, and assign leads across a sales workflow.</li>
+            <li>Workflow automation for lead assignment, follow-ups, and Email/WhatsApp notifications.</li>
+            <li>Activity tracking and audit logs on every user action, for real accountability.</li>
+            <li>Role-based User Management — Super Admin, Admin, Employee — with data masking and validation throughout.</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS (signature) ===== -->
+  <section id="skills" class="section section-panel">
+    <div class="section-inner">
+      <p class="section-eyebrow reveal">04 — Skills</p>
+      <h2 class="section-title reveal">The stack, drawn like I'd actually diagram it</h2>
+
+      <div class="arch reveal">
+        <div class="arch-band">
+          <div class="arch-label"><span>Frontend</span></div>
+          <div class="arch-pills">
+            <span class="pill">Angular</span><span class="pill">React.js</span><span class="pill">TypeScript</span>
+            <span class="pill">JavaScript</span><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">Bootstrap</span>
+          </div>
+        </div>
+        <div class="arch-band">
+          <div class="arch-label"><span>Backend</span></div>
+          <div class="arch-pills">
+            <span class="pill">Laravel</span><span class="pill">Node.js</span><span class="pill">Express.js</span><span class="pill">PHP</span>
+          </div>
+        </div>
+        <div class="arch-band">
+          <div class="arch-label"><span>Database</span></div>
+          <div class="arch-pills">
+            <span class="pill">PostgreSQL</span><span class="pill">MySQL</span>
+          </div>
+        </div>
+        <div class="arch-band">
+          <div class="arch-label"><span>DevOps &amp; Deploy</span></div>
+          <div class="arch-pills">
+            <span class="pill">Git</span><span class="pill">GitHub</span><span class="pill">CI/CD</span>
+            <span class="pill">WHM</span><span class="pill">Plesk Panel</span><span class="pill">Domain Setup</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="also-fluent reveal">
+        <span class="also-label">Also fluent in</span>
+        <span class="pill pill-quiet">REST APIs</span><span class="pill pill-quiet">Webhooks</span>
+        <span class="pill pill-quiet">Cron Jobs</span><span class="pill pill-quiet">Multi-Tenant Systems</span>
+        <span class="pill pill-quiet">Role-Based Access Control</span><span class="pill pill-quiet">OOP</span>
+        <span class="pill pill-quiet">MVC Architecture</span><span class="pill pill-quiet">Jasmine / Karma</span>
+        <span class="pill pill-quiet">Playwright</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education" class="section">
+    <div class="section-inner">
+      <p class="section-eyebrow reveal">05 — Education</p>
+      <div class="edu-card reveal">
+        <div>
+          <h3 class="edu-degree">Bachelor of Physics (B.Sc.)</h3>
+          <p class="edu-school">MR Government Arts &amp; Science College, Mannargudi</p>
+        </div>
+        <div class="edu-meta">
+          <span>2020</span>
+          <span class="edu-sep">·</span>
+          <span>80%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section section-contact">
+    <div class="section-inner">
+      <p class="section-eyebrow reveal light">06 — Contact</p>
+      <h2 class="contact-title reveal">Let's build something<br>that holds up.</h2>
+      <p class="contact-sub reveal">Open to full-stack roles and interesting automation problems. The fastest way to reach me is email.</p>
+
+      <div class="contact-links reveal">
+        <a href="mailto:sgbala006@gmail.com" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          sgbala006@gmail.com
+        </a>
+        <a href="tel:+918778224380" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h4l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v4a2 2 0 0 1-2 2C9.5 22 2 14.5 2 6a2 2 0 0 1 2-2z"/></svg>
+          +91 87782 24380
+        </a>
+        <a href="https://linkedin.com/in/balugovindaraj" target="_blank" rel="noopener" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.01M12 17v-4.5a2.5 2.5 0 0 1 5 0V17M12 10v7"/></svg>
+          linkedin.com/in/balugovindaraj
+        </a>
+        <span class="contact-link contact-link-static">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          Titel Park, Pattabiram, India
+        </span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="section-inner footer-inner">
+    <span>© <span id="year"></span> Balu Govindaraj</span>
+    <span class="footer-built">Built with HTML, CSS &amp; a little JS.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
